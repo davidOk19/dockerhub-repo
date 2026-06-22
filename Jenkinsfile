@@ -6,7 +6,7 @@ pipeline {
         IMAGE_NAME       = 'darasimiok/my-app'
         IMAGE_TAG        = "${BUILD_NUMBER}"
         FULL_IMAGE       = "${IMAGE_NAME}:${IMAGE_TAG}"
-        TARGET_SERVER    = '32.192.87.141'
+        TARGET_SERVER    = '54.196.207.26'
     }
     stages {
 
