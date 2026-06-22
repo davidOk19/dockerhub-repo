@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  web:
+    image: darasimiok/my-app:latest
+    container_name: my-app
+    ports:
+      - "80:5000"
+    restart: always
